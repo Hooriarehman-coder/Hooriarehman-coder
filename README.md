@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I;m Hooria Rehman
+Hi, I'm Hooria Rehman
 BSCS graduate and aspiring web development.
 -Built an AI chatbot with React, Node.js and MongoDB.
 
