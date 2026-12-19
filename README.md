@@ -1,5 +1,7 @@
 # 💫 About Me:
-i'm currently working on flutter <br>Code . Create . Learn
+Hi, I;m Hooria Rehman
+BSCS graduate and aspiring web development.
+-Built an AI chatbot with React, Node.js and MongoDB.
 
 
 ## 🌐 Socials:
